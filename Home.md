@@ -4,6 +4,8 @@
 
 2.[Creating a mail link](#creating-a-mail-link)
 
+3.[Linking a youtube](#create-a-link-to-youtube-video)
+
 
 
 ##  Table Creation
@@ -29,5 +31,6 @@
 </div>
 
 
+When adding youtube, you need to paste the code on both lines Z-vZuBXoCmk, this is what the code will look like 
 
 
